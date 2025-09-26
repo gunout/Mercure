@@ -153,7 +153,8 @@ Résonance spin-orbite: 3:2 (unique dans le système solaire)
 
 # EXAMPLE 
 
-<img width="5970" height="8302" alt="mercury_surface_composition_analysis" src="https://github.com/user-attachments/assets/97abc12c-194e-4016-9b5f-a8cd4b357f61" />
+<img width="5970" height="8275" alt="mercury_temperature_analysis" src="https://github.com/user-attachments/assets/7b9894ae-28ee-4a14-9527-fe2f04100274" />
+
 
 PS : CE SCRIPT GENERE DES RESULTATS AU FORMAT .csv ( TABLEUR ) 
 
